@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://tallerdearteengler.github.io/taller-engler/sitemap.xml
