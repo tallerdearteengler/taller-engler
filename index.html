@@ -79,5 +79,44 @@ Error generating stack: `+n.message+`
 </script>
   <script>(function(){function m(a){var h=a.getAttribute("href");if(!h)return;try{var u=new URL(h,document.baseURI);if((u.protocol==="http:"||u.protocol==="https:")&&u.host!==location.host){a.target="_blank";a.rel="noopener noreferrer";}}catch(e){}}function s(){document.querySelectorAll("a[href]").forEach(m);}if(document.readyState!=="loading"){s();}else{document.addEventListener("DOMContentLoaded",s);}document.addEventListener("click",function(e){var a=e.target&&e.target.closest&&e.target.closest("a[href]");if(a){m(a);}},true);})();</script>
   
+<a id="engler-wa" href="https://wa.me/50241250658?text=Hola%20ENGLER%2C%20quiero%20informaci%C3%B3n%20sobre%20los%20talleres%20para%20mi%20peque." target="_blank" rel="noopener noreferrer" aria-label="Escríbenos por WhatsApp" title="Escríbenos por WhatsApp">
+  <svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true"><path fill="#fff" d="M16 3.2A12.7 12.7 0 0 0 5.1 22.4L3.3 28.8l6.6-1.7A12.7 12.7 0 1 0 16 3.2zm0 23.2c-1.9 0-3.8-.5-5.4-1.5l-.4-.2-3.9 1 1-3.8-.3-.4A10.5 10.5 0 1 1 16 26.4zm5.8-7.9c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.2-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.3.3-.6.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.8s1.2 3.2 1.4 3.5c.2.2 2.4 3.6 5.7 5 .8.4 1.4.6 1.9.7.8.3 1.5.2 2.1.1.6-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/></svg>
+</a>
+<style>
+#engler-wa{position:fixed;right:max(16px,env(safe-area-inset-right));bottom:max(16px,env(safe-area-inset-bottom));z-index:40;
+ width:56px;height:56px;border-radius:50%;background:#25D366;display:flex;align-items:center;justify-content:center;
+ box-shadow:0 8px 24px rgba(37,211,102,.35);transition:transform .2s,box-shadow .2s}
+#engler-wa:hover{transform:translateY(-2px) scale(1.04);box-shadow:0 12px 28px rgba(37,211,102,.45)}
+#engler-wa:focus-visible{outline:3px solid #A78BFA;outline-offset:3px}
+@media (prefers-reduced-motion:reduce){#engler-wa{transition:none}#engler-wa:hover{transform:none}}
+</style>
+<audio id="engler-musica" src="audio/musica-engler.aac" preload="none" loop></audio>
+<button id="engler-musica-btn" type="button" aria-pressed="false" aria-label="Poner música" title="Poner música">
+  <svg class="m-on" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M9 17.5V6.2l10-2.2v11.3a2.6 2.6 0 1 1-1.8-2.4V7.1L10.8 8.5v9a2.6 2.6 0 1 1-1.8-2.4z"/></svg>
+  <svg class="m-off" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M7 5h3.5v14H7zm6.5 0H17v14h-3.5z"/></svg>
+  <span class="m-txt">Música</span>
+</button>
+<style>
+#engler-musica-btn{position:fixed;right:max(16px,env(safe-area-inset-right));bottom:calc(max(16px,env(safe-area-inset-bottom)) + 68px);z-index:40;
+ display:inline-flex;align-items:center;gap:8px;height:48px;padding:0 18px 0 14px;border-radius:999px;border:1px solid #EDE9FE;
+ background:rgba(255,255,255,.92);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);color:#6D28D9;
+ font:600 15px/1 Fredoka,ui-sans-serif,system-ui,sans-serif;box-shadow:0 8px 24px rgba(124,58,237,.18);cursor:pointer;transition:transform .2s,box-shadow .2s}
+#engler-musica-btn:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(124,58,237,.25)}
+#engler-musica-btn:focus-visible{outline:3px solid #A78BFA;outline-offset:3px}
+#engler-musica-btn .m-off{display:none}
+#engler-musica-btn[aria-pressed="true"]{background:linear-gradient(135deg,#7C3AED,#C026D3);color:#fff;border-color:transparent}
+#engler-musica-btn[aria-pressed="true"] .m-on{display:none}
+#engler-musica-btn[aria-pressed="true"] .m-off{display:block}
+@media (max-width:640px){#engler-musica-btn{width:48px;padding:0;justify-content:center;right:calc(max(16px,env(safe-area-inset-right)) + 4px)}#engler-musica-btn .m-txt{display:none}}
+@media (prefers-reduced-motion:reduce){#engler-musica-btn{transition:none}#engler-musica-btn:hover{transform:none}}
+</style>
+<script>
+(function(){var a=document.getElementById('engler-musica'),b=document.getElementById('engler-musica-btn'),t=b.querySelector('.m-txt'),oculta=false;
+a.volume=0.35;
+function pinta(on){b.setAttribute('aria-pressed',on?'true':'false');var l=on?'Pausar música':'Poner música';b.setAttribute('aria-label',l);b.title=l;t.textContent=on?'Pausar':'Música';}
+b.addEventListener('click',function(){if(a.paused){var p=a.play();pinta(true);if(p&&p.catch)p.catch(function(){pinta(false);});}else{a.pause();pinta(false);}});
+document.addEventListener('visibilitychange',function(){if(document.hidden&&!a.paused){a.pause();oculta=true;}else if(!document.hidden&&oculta){oculta=false;a.play().catch(function(){pinta(false);});}});
+a.addEventListener('ended',function(){pinta(false);});})();
+</script>
 </body>
 </html>
